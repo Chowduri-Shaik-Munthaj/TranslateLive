@@ -69,8 +69,8 @@ chat-app/
 
 # Clone the repository and install dependencies for both workspaces:
 ``` bash
-git clone https://github.com/your-username/linguabridge.git
-cd linguabridge/chat-app
+git clone https://github.com/Chowduri-Shaik-Munthaj/TranslateLive/.git
+cd TranslateLive/chat-app
 ```
 # Install server dependencies:
 ```bash
